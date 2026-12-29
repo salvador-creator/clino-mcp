@@ -15,7 +15,7 @@ Claude answers in German, French, Italian, English, Spanish or Portuguese.
 ## Install in Claude Code
 
 ```
-/plugin install clino --marketplace salvador-creator/clino-mcp
+/plugin install clino-household-employment --marketplace salvador-creator/clino-mcp
 ```
 
 ## What is inside
