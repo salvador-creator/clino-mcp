@@ -1,0 +1,23 @@
+{
+  "name": "clino",
+  "displayName": "Clino",
+  "version": "1.0.0",
+  "description": "Employ a cleaner, nanny or carer in Switzerland: minimum wage, full cost, net wage, contract terms and registration steps for all 26 cantons, with the official sources.",
+  "author": {
+    "name": "Clino",
+    "url": "https://clino.ch"
+  },
+  "homepage": "https://clino.ch/en/mcp",
+  "repository": "https://github.com/salvador-creator/clino-mcp",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "switzerland",
+    "household",
+    "cleaner",
+    "nanny",
+    "carer",
+    "minimum-wage",
+    "payroll"
+  ],
+  "privacyPolicyUrl": "https://clino.ch/en/privacy"
+}

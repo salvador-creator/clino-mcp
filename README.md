@@ -27,6 +27,7 @@ The answers come from the same calculator and canton data that run [clino.ch](ht
 | **Claude** (claude.ai, Desktop) | Settings → Connectors → Add custom connector → URL `https://clino.ch/mcp` |
 | **ChatGPT** | Settings → Apps & Connectors → Advanced settings: developer mode on, then Create → URL `https://clino.ch/mcp`, no authentication |
 | **Claude Code** | `claude mcp add --transport http clino https://clino.ch/mcp` |
+| **Claude Code, with the skill** | `/plugin install clino --marketplace salvador-creator/clino-mcp` ([plugin](plugins/clino)) |
 | **Cursor** | [One-click install](https://clino.ch/en/mcp#cursor) or the JSON below in `~/.cursor/mcp.json` |
 | **VS Code** | [One-click install](https://clino.ch/en/mcp#vscode) or `.vscode/mcp.json` below |
 | **Gemini CLI** | `gemini extensions install https://github.com/salvador-creator/clino-mcp` |

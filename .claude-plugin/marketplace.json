@@ -1,0 +1,15 @@
+{
+  "name": "clino-mcp",
+  "description": "Clino plugins for Claude: household employment in Switzerland.",
+  "owner": {
+    "name": "Clino",
+    "url": "https://clino.ch"
+  },
+  "plugins": [
+    {
+      "name": "clino",
+      "source": "./plugins/clino",
+      "description": "Employ a cleaner, nanny or carer in Switzerland: minimum wage, full cost, net wage, contract terms and registration steps for all 26 cantons, with the official sources."
+    }
+  ]
+}
